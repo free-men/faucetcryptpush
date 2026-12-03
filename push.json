@@ -1,1 +1,48 @@
 
+{
+  "version": 1,
+  "speed_50": {
+    "enabled": true,
+    "delayHours": 12.0,
+    "title": "⚡ {symbol} Speed Warning: Dropped to 50%!",
+    "message": "Your {symbol} mining speed has decreased by 50%. Open the app to overclock back to 100%!",
+    "url": ""
+  },
+  "stopped": {
+    "enabled": true,
+    "delayHours": 24.0,
+    "title": "🛑 {symbol} Faucet Halted (24h Limit Reached)",
+    "message": "Your 24-hour cycle has finished! Tap to claim accumulated {symbol} and restart mining.",
+    "url": ""
+  },
+  "inactivity_7d": {
+    "enabled": true,
+    "intervalDays": 7.0,
+    "title": "💎 We miss you! Your {symbol} vault is waiting",
+    "message": "You haven't checked your {name} faucet in 7 days. Return now to claim your bonuses!",
+    "url": ""
+  },
+  "monthly_promo": {
+    "enabled": true,
+    "intervalDays": 30.0,
+    "title": "🚀 Earn {promoName} ({promoSymbol}) Too!",
+    "message": "Multiply your crypto rewards! Download our {promoName} Faucet on Google Play and mine {promoSymbol} in parallel!",
+    "url": "",
+    "apps": [
+      { "symbol": "BTC", "name": "Bitcoin", "url": "https://play.google.com/store/apps/details?id=crypto.faucet.bitcoin.BTC" },
+      { "symbol": "ETH", "name": "Ethereum", "url": "https://play.google.com/store/apps/details?id=crypto.faucet.ethereum.ETH" },
+      { "symbol": "BNB", "name": "BNB", "url": "https://play.google.com/store/apps/details?id=crypto.faucet.bnb.BNB" },
+      { "symbol": "SOL", "name": "Solana", "url": "https://play.google.com/store/apps/details?id=crypto.faucet.solana.SOL" },
+      { "symbol": "TON", "name": "Toncoin", "url": "https://play.google.com/store/apps/details?id=crypto.faucet.toncoin.TON" },
+      { "symbol": "TRX", "name": "TRON", "url": "https://play.google.com/store/apps/details?id=crypto.faucet.tron.TRX" },
+      { "symbol": "DOGE", "name": "Dogecoin", "url": "https://play.google.com/store/apps/details?id=crypto.faucet.dogecoin.DOGE" },
+      { "symbol": "LTC", "name": "Litecoin", "url": "https://play.google.com/store/apps/details?id=crypto.faucet.litecoin.LTC" },
+      { "symbol": "XRP", "name": "XRP", "url": "https://play.google.com/store/apps/details?id=crypto.faucet.xrp.XRP" },
+      { "symbol": "XMR", "name": "Monero", "url": "https://play.google.com/store/apps/details?id=crypto.faucet.monero.XMR" },
+      { "symbol": "ZEC", "name": "Zcash", "url": "https://play.google.com/store/apps/details?id=crypto.faucet.zcash.ZEC" },
+      { "symbol": "HYPE", "name": "Hyperliquid", "url": "https://play.google.com/store/apps/details?id=crypto.faucet.hyperliquid.HYPE" },
+      { "symbol": "USDT", "name": "Tether USD", "url": "https://play.google.com/store/apps/details?id=crypto.faucet.tether.USDT" },
+      { "symbol": "USDC", "name": "USD Coin", "url": "https://play.google.com/store/apps/details?id=crypto.faucet.usdc.USDC" }
+    ]
+  }
+}
